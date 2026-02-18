@@ -1,0 +1,6 @@
+Ahora evalúa un escenario de estrés:
+- tasa Banxico +1.00 pp desde el último dato
+- inflación +0.50 pp desde el último dato
+Ajusta tu respuesta corrigiendo cualquier generalización del análisis previo y explícita 1 limitación.
+Mantén la misma estructura: resumen ejecutivo, 3 riesgos, 2 oportunidades.
+Máximo 140 palabras.

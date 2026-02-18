@@ -1,0 +1,6 @@
+Actúa como analista senior de riesgo para un comité de crédito.
+Con base en la tabla de inflación (YoY), tasa Banxico y SHF HPI (YoY), redacta:
+1) Resumen ejecutivo (máx 120 palabras)
+2) Control de riesgos en condiciones de crédito.
+3) 2 oportunidades
+No inventes datos: usa solo los valores provistos.

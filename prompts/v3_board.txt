@@ -1,0 +1,5 @@
+Redacta una recomendación final para Consejo Directivo:
+- dictamen: VERDE / AMARILLO / ROJO
+- justificación en 5 bullets
+- 1 condición de control (ej. pricing, originación selectiva, límites)
+Máximo 100 palabras.
